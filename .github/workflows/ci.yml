@@ -47,7 +47,7 @@ jobs:
   # ===============================
   deploy:
     needs: docker # ci #
-    runs-on: foad
+    runs-on: aissatou
 
     steps:
       - name: Pull latest image
