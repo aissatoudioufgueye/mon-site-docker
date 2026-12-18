@@ -68,7 +68,4 @@ jobs:
 
       - name: Run new container
         run: |
-          docker run -d \
-            -p 80:80 \
-            --name ci-app \
-            aissatoudioufgueye/foad:v1.2
+          docker run -d -p 80:80 --name ci-app aissatoudioufgueye/foad:v1.2
