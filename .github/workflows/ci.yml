@@ -46,8 +46,8 @@ jobs:
   # JOB 3 - CD : DEPLOY
   # ===============================
   deploy:
-    needs: ci # ci #
-    runs-on: runner-foad
+    needs: docker # ci #
+    runs-on: foad
 
     steps:
       - name: Pull latest image
